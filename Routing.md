@@ -1,4 +1,4 @@
-Developer can create route endpoint by mentioning url, request method, the event which going to fire and some request mapping configurations. All these routing rules are used inside ApiGateway.
+Developer can create route endpoint by mentioning url, request method, the event which going to fire and some request mapping configurations. All these routing rules are used inside API Gateway.
 
 #### Sample Routing Spec
 ```yml
