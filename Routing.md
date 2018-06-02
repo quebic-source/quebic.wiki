@@ -1,7 +1,6 @@
 Developer can create route endpoint by mentioning url, request method, the event which going to fire and some request mapping configurations. All these routing rules are used inside ApiGateway.
 
-##### Routing Spec
- * Routing .yml spec is used to describe how it behave when invoke it.
+#### Sample Routing Spec
 ```yml
 name: users_route # route name just for identify
 requestMethod: POST 
