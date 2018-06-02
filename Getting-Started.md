@@ -1,9 +1,3 @@
-# Quebic - FaaS Framework
-
-Quebic is a framework for writing serverless functions to run on Kubernetes. You can write your functions in any language. Currently quebic supports only for Java and NodeJS. [Example Project](https://github.com/quebic-source/quebic-sample-project)
-
-![quebic](https://github.com/quebic-source/quebic/blob/master/docs/quebic.png)
-
 ## Contents
 * [Getting Started](#getting-started)
 * [Functions](#functions)
@@ -268,10 +262,3 @@ context.logger().info("log info");
  * Quebic cli config file is located at $HOME/.quebic-faas/cli-config.yml
  * Also you can pass arguments to the quebic cli in runtime.
  * Run **quebic -h** to list down all available commands. 
- 
- ##  <a name="consultants"></a>Authors
- * Tharanga Thennakoon - tharanganilupul@gmail.com 
- * [Linkedin](https://lk.linkedin.com/in/tharanga-thennakoon)
-
- ## License
- * This project is licensed under the Apache Licensed V2
