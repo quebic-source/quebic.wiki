@@ -1,0 +1,2 @@
+![Synchronous Invocation](https://github.com/quebic-source/quebic/blob/master/docs/digram-4.png)
+Quebic also supports to API Gateway to act as asynchronous http-interface. you can do it by just setting async = true in route endpoint setting.
