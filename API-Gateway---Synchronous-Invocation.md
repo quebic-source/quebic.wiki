@@ -1,2 +1,0 @@
-![Synchronous Invocation](https://github.com/quebic-source/quebic/blob/master/docs/digram-3.png)
-By default API Gateway behave as synchronous http-interface.  When user send request API Gateway ,the request-handle keep awaiting the request until response come. Response must be received within the mentioned time-out period otherwise API Gateway send timeout error response to user.. The timeout period is mentioned when route endpoint create.
