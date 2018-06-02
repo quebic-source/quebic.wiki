@@ -4,5 +4,5 @@ Quebic also supports to API Gateway to act as asynchronous http-interface. You c
 After client send his request through the API Gateway, He immediately gets a reference id (request-id) to track the request. Then client can check the request by using that request-id from request-tracker endpoint of API Gateway, If function already completed the task  client will get the result of request, otherwise he will get request-still-processing message.
 
  ```
- /request-tracker/{request-id}
+ <api-gateway>/request-tracker/{request-id}
  ```
